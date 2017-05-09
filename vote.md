@@ -5,7 +5,7 @@
 ## 使い方
 
 - 行頭に `vote 2-4` あるいは `投票 2-4` が含まれたメッセージを送ると Bot が :two: :three: :four: を Add reaction してきます．他のメンバーも :two: :three: :four: を Add reaction することによって投票することができます．
-- 行頭に `vote 4` あるいは `投票 4` が含まれる場合，Bot は :one: :two: :three: :four: をAdd reactionします．
+- 行頭に `vote 4` あるいは `投票 4` が含まれる場合，Bot は :one: :two: :three: :four: をAdd reaction します．
 - 投票は :zero: から :keycap_ten: の範囲で作成することができます．
 
 ## 注意
