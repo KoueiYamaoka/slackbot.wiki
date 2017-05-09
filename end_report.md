@@ -4,7 +4,9 @@
 * 研究室内から使用すること
 * ネットワークに接続されていること
     * windowsの場合: putty付属のplink.exeがインストールされていること
+        * ここなどから(http://hp.vector.co.jp/authors/VA024651/PuTTYkj.html)
     * linuxの場合: ssh, sshpass がインストールされていること
+        * `$ sudo apt-get install sshpass` 
 * &yen; と &#92; は等価
 
 ## 使用方法
