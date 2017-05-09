@@ -31,11 +31,11 @@ system(cmd);
 
 ### linux
 ```
- cmd = 'sshpass -p mmlabtest ssh mmlab@172.16.0.196 ''python3 ~/endReport (username@slack) (script name)''';
- system(cmd);                                                                                                                                                                                                                                  
+cmd = 'sshpass -p mmlabtest ssh mmlab@172.16.0.196 ''python3 ~/endReport (username@slack) (script name)''';
+system(cmd);
 ```
 * 例
 ```
- cmd = 'sshpass -p mmlabtest ssh mmlab@172.16.0.196 ''python3 ~/endReport yamaoka test.m''';
- system(cmd);                                                                                                                                                                                                                                  
+cmd = 'sshpass -p mmlabtest ssh mmlab@172.16.0.196 ''python3 ~/endReport yamaoka test.m''';
+system(cmd);
 ```
