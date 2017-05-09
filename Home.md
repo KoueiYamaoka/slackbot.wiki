@@ -4,5 +4,6 @@
 
 ## 主な機能
 
-- [end_report](end_report)
-- [mahjong](mahjong)
+- [プログラム実行終了通知](end_report)
+- [麻雀得点計算](mahjong)
+- [数字投票](vote)
