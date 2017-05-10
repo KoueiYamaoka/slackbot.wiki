@@ -14,7 +14,7 @@
     * コード内の(username@slack) はslackでのユーザ名に変更 (ex: yamaoka)
     * コード内の(script name) は実行するスクリプト名に変更 (ex: test.m)
 
-### matlab
+### MATLAB
 #### windows
 1. puttyがあるフォルダのパスを調べる
     * puttyフォルダを開き，アドレスバーを右クリックでアドレスをコピー
@@ -63,7 +63,8 @@ os.system(cmd);
 テスト期間中はサーバの都合上パスワードが必要なため面倒になっている．
 
 ## 既知のエラー
-* ubuntu 16.04 で matlab を使用時
+* ubuntu 16.04 で MATLAB を使用時
+
 ssl のバージョンがミスマッチしてるとかいうエラーをMATLABが吐く．
 
 解決策は不明なため，以下のように力技で戦う．
