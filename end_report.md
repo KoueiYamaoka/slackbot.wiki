@@ -61,3 +61,15 @@ os.system(cmd);
 プログラム本体はサーバにあり，上記コマンドはスクリプトから ssh コマンドを呼び出しているだけ．
 他言語でも変数 cmd に格納してある文字列を実行すると，この機能が使えるはず．
 テスト期間中はサーバの都合上パスワードが必要なため面倒になっている．
+
+## 既知のエラー
+* ubuntu 16.04 で matlab を使用時
+ssl のバージョンがミスマッチしてるとかいうエラーをMATLABが吐く．
+
+解決策は不明なため，以下のように力技で戦う．
+```
+$ matlab -nodesktop -nosplash -r '(script name W/O .m); exit' ; sshpass -p mmlabtest ssh mmlab@172.16.0.196 'python3 ~/endReport (username@slack) (script name)
+```
+* コマンドmatlabはmatlabの実行ファイルを起動するalias
+* (script name W/O .m) は実行ファイルが test.m であれば test
+* sshpass ... は長いのでaliasでも貼ればいいのでは
