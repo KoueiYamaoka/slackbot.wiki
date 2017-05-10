@@ -14,7 +14,8 @@
     * コード内の(username@slack) はslackでのユーザ名に変更 (ex: yamaoka)
     * コード内の(script name) は実行するスクリプト名に変更 (ex: test.m)
 
-### windows
+### matlab
+#### windows
 1. puttyがあるフォルダのパスを調べる
     * puttyフォルダを開き，アドレスバーを右クリックでアドレスをコピー
 2. (path_to_putty)をコピーしたものに置き換える
@@ -29,7 +30,7 @@ cmd = 'C:\Users\Owner\Desktop\putty-0.67-ja20160306\plink.exe mmlab@172.16.0.196
 system(cmd);
 ```
 
-### linux
+#### linux
 ```
 cmd = 'sshpass -p mmlabtest ssh mmlab@172.16.0.196 ''python3 ~/endReport (username@slack) (script name)''';
 system(cmd);
@@ -39,3 +40,24 @@ system(cmd);
 cmd = 'sshpass -p mmlabtest ssh mmlab@172.16.0.196 ''python3 ~/endReport yamaoka test.m''';
 system(cmd);
 ```
+
+### python
+MATLABとほぼ同じ
+#### linux
+```
+import os
+cmd = "sshpass -p mmlabtest ssh mmlab@172.16.0.196 'python3 ~/endReport (username@slack) (script name)'"
+os.system(cmd)
+```
+
+#### windows (未確認)
+```
+import
+cmd = '(path_to_putty)\plink.exe mmlab@172.16.0.196 -pw mmlabtest python3 endReport (username@slack) (script name)';
+os.system(cmd);
+```
+
+## 詳細
+プログラム本体はサーバにあり，上記コマンドはスクリプトから ssh コマンドを呼び出しているだけ．
+他言語でも変数 cmd に格納してある文字列を実行すると，この機能が使えるはず．
+テスト期間中はサーバの都合上パスワードが必要なため面倒になっている．
