@@ -21,23 +21,23 @@
 2. (path_to_putty)をコピーしたものに置き換える
 
 ```
-cmd = '(path_to_putty)\plink.exe mmlab@172.16.0.196 -pw mmlabtest python3 endReport (username@slack) (script name)';
+cmd = '(path_to_putty)\plink.exe shumaikun@172.16.0.210 -pw (パスワード。誰かに聞いてね) python3 endReport (slack のユーザ名) (script name)';
 system(cmd);
 ```
 * 例
 ```
-cmd = 'C:\Users\Owner\Desktop\putty-0.67-ja20160306\plink.exe mmlab@172.16.0.196 -pw mmlabtest python3 endReport yamaoka test.m';
+cmd = 'C:\Users\Owner\Desktop\putty-0.67-ja20160306\plink.exe shumaikun@172.16.0.210 -pw (パスワード。誰かに聞いてね) python3 endReport yamaoka test.m';
 system(cmd);
 ```
 
 #### linux
 ```
-cmd = 'sshpass -p mmlabtest ssh mmlab@172.16.0.196 ''python3 ~/endReport (username@slack) (script name)''';
+cmd = 'sshpass -p (パスワード。誰かに聞いてね) ssh shumaikun@172.16.0.210 ''python3 ~/endReport (slack のユーザ名) (script name)''';
 system(cmd);
 ```
 * 例
 ```
-cmd = 'sshpass -p mmlabtest ssh mmlab@172.16.0.196 ''python3 ~/endReport yamaoka test.m''';
+cmd = 'sshpass -p (パスワード。誰かに聞いてね) ssh shumaikun@172.16.0.210 ''python3 ~/endReport yamaoka test.m''';
 system(cmd);
 ```
 
@@ -46,14 +46,14 @@ MATLABとほぼ同じ
 #### linux
 ```
 import os
-cmd = "sshpass -p mmlabtest ssh mmlab@172.16.0.196 'python3 ~/endReport (username@slack) (script name)'"
+cmd = "sshpass -p (パスワード。誰かに聞いてね) ssh shumaikun@172.16.0.210 'python3 ~/endReport (slack のユーザ名) (script name)'"
 os.system(cmd)
 ```
 
 #### windows (未確認)
 ```
 import
-cmd = '(path_to_putty)\plink.exe mmlab@172.16.0.196 -pw mmlabtest python3 endReport (username@slack) (script name)';
+cmd = '(path_to_putty)\plink.exe shumaikun@172.16.0.210 -pw (パスワード。誰かに聞いてね) python3 endReport (slack のユーザ名) (script name)';
 os.system(cmd);
 ```
 
@@ -67,7 +67,7 @@ os.system(cmd);
 - ssl のバージョンがミスマッチしてるとかいうエラーをMATLABが吐く．
 - 解決策は不明なため，以下のように力技で戦う．
 ```
-$ matlab -nodesktop -nosplash -r '(script name W/O .m); exit' ; sshpass -p mmlabtest ssh mmlab@172.16.0.196 'python3 ~/endReport (username@slack) (script name)
+$ matlab -nodesktop -nosplash -r '(script name W/O .m); exit' ; sshpass -p (パスワード。誰かに聞いてね) ssh shumaikun@172.16.0.210 'python3 ~/endReport (slack のユーザ名) (script name)
 ```
 * コマンドmatlabはmatlabの実行ファイルを起動するalias
 * (script name W/O .m) は実行ファイルが test.m であれば test
