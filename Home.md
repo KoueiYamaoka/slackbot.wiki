@@ -8,3 +8,4 @@
 - [麻雀得点計算](mahjong)
 - [数字投票](vote)
 - [今日の飯はどこに行く？](shop_suggestion)
+- [この日の予定はなんですか)(getSchedule)
